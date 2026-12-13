@@ -2,7 +2,7 @@ THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
 ============================================================
 
 Project: verible
-Generated: 2026-11-15
+Generated: 2026-12-13
 Tool: SCANOSS (snippet detection with License dataset)
 Components: 9
 
@@ -52,14 +52,16 @@ COMPONENT ATTRIBUTIONS
   License: Apache-2.0, NCSA
 
   github.com/chipsalliance/verible
-  Version: v0.0.0-20260802155824-a5ddf0f05a66
-  Source: https://proxy.golang.org/github.com/chipsalliance/verible/@v/v0.0.0-20260802155824-a5ddf0f05a66.zip
+  Version: v0.0.0-20260920131814-c1d8f5e8be41
+  Source: https://proxy.golang.org/github.com/chipsalliance/verible/@v/v0.0.0-20260920131814-c1d8f5e8be41.zip
   PURL: pkg:golang/github.com/chipsalliance/verible
   Copyright:
     Copyright 2007-2016 University of Illinois at Urbana-Champaign
     Copyright 2011 IETF Trust and the persons identified as authors of the code
     Copyright 2017-2020 The Verible Authors
+    Copyright 2017-2022 The Verible Authors
     Copyright 2017-2023 The Verible Authors
+    Copyright 2017-2026 The Verible Authors
     Copyright 2023 The Verible Authors
   License: Apache-2.0, BSD-3-Clause, NCSA
 
